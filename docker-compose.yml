@@ -1,0 +1,7 @@
+services:
+  nestlyn:
+    build: .
+    container_name: nestlyn
+    ports:
+      - "8080:80"
+    restart: unless-stopped
